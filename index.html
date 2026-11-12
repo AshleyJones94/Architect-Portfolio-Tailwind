@@ -11,8 +11,9 @@
     <style type="text/tailwindcss">
         @theme {
             --color-primary: rgba(38, 121, 255, 1);
-            --color-secondary: rgba(235, 235, 235, 1);
+            --color-secondary: rgba(249, 249, 249, 1);
             --color-tertiary: rgba(0, 0, 0, 1);
+            --color-grey: rgba(226, 226, 226, 1);
         }
     </style>
     </style>
@@ -53,9 +54,110 @@
 
 <body>
 
-    <section>
-        <h1>test</h1>
+    <!-- Hero section -->
+    <section class="bg-secondary px-8">
+        <div class="pt-27 pb-17">
+            <div class="mb-5">
+                <p class="text-lg tracking-widest">SELECTED WORKS 2023 — 2024</p>
+            </div>
+            <div class="grid grid-cols-[60%_auto] gap-40">
+                <div class="inline-block">
+                    <h1 class="text-8xl/20 font-bold">ARCHITECTURAL INTEGRITY & SPATIAL LOGIC.</h1>
+                </div>
+                <div class="inline-block mt-2">
+                    <p class="border-l-3 pl-7 mr-12 text-lg/7 mb-8">A focused investigation into modular structures and technical precision within high-density urban environments. Designed for clarity, authority, and high-performance utility.</p>
+                    <div class="grid grid-cols-2 gap-4 mr-2">
+                        <button type="button" class="bg-tertiary text-white text-sm/5 font-medium py-4 px-8 rounded">EXPLORE PORTFOLIO</button>
+                        <button type="button" class="bg-grey text-black text-sm/5 font-medium py-4 px-8 rounded">OUR PHILOSOPHY</button>
+                    </div>
+                </div>
+            </div>
+        </div>
     </section>
+
+    <!-- Statistics section -->
+    <section class="bg-secondary border-t-2 border-grey">
+        <div class="grid grid-cols-4 py-11.5 gap-20 px-8">
+            <div class="inline border-r-2 border-grey">
+                <p class="font-medium">PROJECTS COMPLETED</p>
+                <h3 class="text-5xl italic font-bold">42+</h3>
+            </div>
+            <div class="inline border-r-2 border-grey">
+                <p class="font-medium">GLOBAL AWARDS</p>
+                <h3 class="text-5xl italic font-bold">12</h3>
+            </div>
+            <div class="inline border-r-2 border-grey">
+                <p class="font-medium">TECHNICAL CERTS</p>
+                <h3 class="text-5xl italic font-bold">08</h3>
+            </div>
+            <div class="inline">
+                <p class="font-medium">DESIGN LABS</p>
+                <h3 class="text-5xl italic font-bold">03</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Current projects section -->
+    <section class="bg-secondary border-t-2 border-grey px-8">
+
+        <!-- Current projects title bar -->
+        <div class="grid grid-cols-[80%_auto] border-b-3">
+
+            <div class=" py-10 gap-20">
+                <div class="block pb-2">
+                    <p class="text-lg/5 font-medium tracking-widest">INDEX</p>
+                </div>
+                <div class="block">
+                    <h1 class="text-6xl font-bold">CURRENT PROJECTS</h1>
+                </div>
+            </div>
+            <div class=" py-10 gap-20 text-right">
+                <div class="block pt-6">
+                    <p class="text-lg/5 font-medium tracking-widest">SORT BY</p>
+                </div>
+                <div class="block pt-4">
+                    <p class="text-md font-bold underline">YEAR: 2024</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Current projects list -->
+        <div class=" pt-7 pb-11 gap-20 px-4 mt-10">
+
+            <div class="grid grid-cols-[7%_32%_20%_5%] items-center border-b-2 border-grey py-9.5">
+                <div><p class="text-lg font-bold">001</p></div>
+                <div><h3 class="text-2xl font-extrabold">VORTEX HOUSING COMPLEX</h3></div>
+                <div><p class="text-lg">STOCKHOLM, SE</p></div>
+                <div class="flex gap-2">
+                    <div class="bg-grey text-xs font-extrabold p-1"><p>URBAN</p></div>
+                    <div class="bg-grey text-xs font-extrabold p-1"><p>RESIDENTIAL</p></div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-[7%_32%_20%_5%] items-center border-b-2 border-grey py-9.5">
+                <div><p class="text-lg font-bold">002</p></div>
+                <div><h3 class="text-2xl font-extrabold">THE LINEAR OBSERVATORY</h3></div>
+                <div><p class="text-lg">ATACAMA, CL</p></div>
+                <div class="flex gap-2">
+                    <div class="bg-grey text-xs font-extrabold p-1"><p>SCIENCE</p></div>
+                    <div class="bg-grey text-xs font-extrabold p-1"><p>MINIMALIST</p></div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-[7%_32%_20%_5%] items-center border-b-2 border-grey py-9.5">
+                <div><p class="text-lg font-bold">003</p></div>
+                <div><h3 class="text-2xl font-extrabold">BRUTALIST ATRIUM</h3></div>
+                <div><p class="text-lg">BERLIN, DE</p></div>
+                <div class="flex gap-2">
+                    <div class="bg-grey text-xs font-extrabold p-1"><p>PUBLIC</p></div>
+                    <div class="bg-grey text-xs font-extrabold p-1"><p>INTERIOR</p></div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
 
 <footer class="bg-secondary py-10 border-t-2 shadow-sm">
 
