@@ -17,20 +17,28 @@
             --color-grey: rgba(226, 226, 226, 1);
             --color-darkgrey: rgba(130, 130, 130, 1);
         }
-    </style>
+        @theme {
+            --breakpoint-*: initial;
+            --breakpoint-xs: 560px;
+            --breakpoint-sm: 640px;
+            --breakpoint-md: 768px;
+            --breakpoint-lg: 1024px;
+            --breakpoint-xl: 1280px;
+            --breakpoint-2xl: 1536px;
+        }
     </style>
     <title>My Portfolio - Home</title>
 </head>
 
 <!-- Navigation bar inc. logo, tags, search, and button -->
 <header class="bg-secondary py-5 border-b-2 shadow-sm">
-    <nav class="flex justify-between items-center mx-5 border">
+    <nav class="flex justify-between items-center mx-5">
         <!-- Container for logo/text -->
-        <div class="flex border">
+        <div class="flex">
             <h1 class="font-bold text-2xl">ASHLEY-PORTFOLIO-V1</h1>
         </div>
         <!-- Container for nav bar -->
-        <ul class="flex gap-8 items-center border">
+        <ul class="flex gap-8 items-center">
             <li><a href="./index.html" class="text-tertiary font-bold hover:underline hover:underline-offset-10 decoration-2 relative inline-block after:content-[''] after:absolute after:left-0 after:-bottom-1.5 after:w-full after:h-[2px] after:bg-black">HOME</a></li>
             <li><a href="./projects.html" class="text-tertiary font-bold hover:underline hover:underline-offset-10 decoration-2 relative inline-block">PROJECTS</a></li>
             <li><a href="./contact.html" class="text-tertiary font-bold hover:underline hover:underline-offset-10 decoration-2 relative inline-block">CONTACT</a></li>
@@ -39,7 +47,7 @@
         <div class="flex gap-8 items-center">
             <div>
                 <svg
-                class="h-6 w-6 border"
+                class="h-6 w-6"
                 xmlns="http://www.w3.org/2000/svg"
                 viewBox="0 0 640 640">
                 <!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
@@ -62,11 +70,11 @@
             <div class="mb-5">
                 <p class="text-lg tracking-widest">SELECTED WORKS 2023 — 2024</p>
             </div>
-            <div class="grid grid-cols-[60%_auto] gap-40">
+            <div class="md:grid grid-cols-[65%_auto] gap-10">
                 <div class="inline-block">
-                    <h1 class="text-8xl/20 font-extrabold">ARCHITECTURAL INTEGRITY & SPATIAL LOGIC.</h1>
+                    <h1 class="font-extrabold text-4xl/8 mb-5 xs:text-4xl/8 sm:text-5xl/8 md:text-6xl/12 lg:text-7xl/15 xl:text-8xl/20">ARCHITECTURAL INTEGRITY & SPATIAL LOGIC.</h1>
                 </div>
-                <div class="inline-block mt-2">
+                <div class="block">
                     <p class="border-l-3 pl-7 mr-12 text-lg/7 mb-8">A focused investigation into modular structures and technical precision within high-density urban environments. Designed for clarity, authority, and high-performance utility.</p>
                     <div class="grid grid-cols-2 gap-4 mr-2">
                         <a href="#" class="bg-tertiary text-white text-sm/5 font-medium text-center py-4 px-8 hover:bg-primary"><p>EXPLORE PORTFOLIO</p></a>
