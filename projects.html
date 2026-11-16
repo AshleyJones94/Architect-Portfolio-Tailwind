@@ -17,26 +17,34 @@
             --color-grey: rgba(226, 226, 226, 1);
             --color-darkgrey: rgba(130, 130, 130, 1);
         }
-    </style>
+        @theme {
+            --breakpoint-*: initial;
+            --breakpoint-xs: 560px;
+            --breakpoint-sm: 640px;
+            --breakpoint-md: 768px;
+            --breakpoint-lg: 1024px;
+            --breakpoint-xl: 1280px;
+            --breakpoint-2xl: 1536px;
+        }
     </style>
     <title>My Portfolio - Projects</title>
 </head>
 
 <!-- Navigation bar inc. logo, tags, search, and button -->
 <header class="bg-secondary py-5 border-b-2 shadow-sm">
-    <nav class="flex justify-between items-center mx-5 border">
+    <nav class="block md:flex justify-between items-center mx-0 md:mx-8">
         <!-- Container for logo/text -->
-        <div class="flex border">
+        <div class="flex justify-center md:justify-left mb-2 md:mb-0">
             <h1 class="font-bold text-2xl">ASHLEY-PORTFOLIO-V1</h1>
         </div>
         <!-- Container for nav bar -->
-        <ul class="flex gap-8 items-center border">
+        <ul class="flex gap-8 items-center justify-center md:justify-left mb-4 md:mb-0">
             <li><a href="./index.html" class="text-tertiary font-bold hover:underline hover:underline-offset-10 decoration-2 relative inline-block">HOME</a></li>
             <li><a href="./projects.html" class="text-tertiary font-bold hover:underline hover:underline-offset-10 decoration-2 relative inline-block after:content-[''] after:absolute after:left-0 after:-bottom-1.5 after:w-full after:h-[2px] after:bg-black">PROJECTS</a></li>
             <li><a href="./contact.html" class="text-tertiary font-bold hover:underline hover:underline-offset-10 decoration-2 relative inline-block">CONTACT</a></li>
         </ul>
         <!-- Container for search icon and download button -->
-        <div class="flex gap-8 items-center">
+        <div class="flex gap-8 items-center justify-center md:justify-left">
             <div>
                 <svg
                 class="h-6 w-6"
@@ -48,7 +56,7 @@
                 </svg>
             </div>
             <div>
-                <button type="button" class="bg-tertiary w-42 text-white p-2 text-sm rounded hover:bg-primary">DOWNLOAD_CV</button>
+                <button type="button" class="flex justify-center bg-tertiary w-42 text-white p-2 text-sm rounded hover:bg-primary">DOWNLOAD_CV</button>
             </div>
         </div>
     </nav>
@@ -58,9 +66,9 @@
 
     <!-- Selected_works projects section -->
     <section class="bg-secondary px-8">
-        <div class="pt-27 pb-17">
-            <div class="block border-l-4 pl-10 w-176">
-                <h1 class="text-6xl font-extrabold mb-5">SELECTED_WORKS</h1>
+        <div class="pt-20 md:pt-27 pb-17">
+            <div class="block border-l-4 pl-5 md:pl-10 md:w-176">
+                <h1 class="text-3xl font-extrabold mb-5">SELECTED_WORKS</h1>
                 <p>AN ARCHIVAL COLLECTION OF ACADEMIC AND PERSONAL PROJECTS FOCUSING ON STRUCTURAL INTEGRITY, COMPUTATIONAL DESIGN, AND INTERACTIVE SYSTEMS. 2022 — 2024.</p>
             </div>
         </div>
