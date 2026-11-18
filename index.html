@@ -15,6 +15,7 @@
             --color-tertiary: rgba(0, 0, 0, 1);
             --color-lightgrey: rgba(243, 243, 243, 1);
             --color-grey: rgba(226, 226, 226, 1);
+            --color-darkergrey: rgba(213, 213, 213, 1);
             --color-darkgrey: rgba(130, 130, 130, 1);
         }
         @theme {
@@ -25,6 +26,16 @@
             --breakpoint-lg: 1024px;
             --breakpoint-xl: 1280px;
             --breakpoint-2xl: 1536px;
+        }
+        @theme {
+            --tracking-tightest: -0.075em;
+            --tracking-tigher: -0.05em;
+            --tracking-tight: -0.025em;
+            --tracking-normal: 0em;
+            --tracking-wide: 0.025em;
+            --tracking-wider: 0.05em;
+            --tracking-widest: 0.1em;
+            --tracking-extrawide: 0.14em;
         }
     </style>
     <title>My Portfolio - Home</title>
@@ -66,19 +77,19 @@
 
     <!-- Hero section -->
     <section class="bg-secondary px-8">
-        <div class="pt-20 md:pt-27 pb-17">
+        <div class="pt-20 md:pt-27 pb-10">
             <div class="mb-5">
-                <p class="text-lg tracking-widest">SELECTED WORKS 2023 — 2024</p>
+                <p class="xl:text-xl tracking-extrawide">SELECTED WORKS 2023 — 24</p>
             </div>
-            <div class="md:grid grid-cols-[65%_auto] gap-10">
-                <div class="inline-block">
-                    <h1 class="font-extrabold text-4xl/8 xs:text-5xl/10 sm:text-6xl/13 md:text-7xl/16 lg:text-8xl/20 xl:text-9xl/26 mb-5">ARCHITECTURAL INTEGRITY & SPATIAL LOGIC.</h1>
+            <div class="md:grid grid-cols-[66%_auto] gap-10">
+                <div class="inline-block w-170">
+                    <h1 class="text-4xl/8 xs:text-5xl/10 sm:text-6xl/13 md:text-7xl/16 lg:text-8xl/20 xl:text-8xl/21 font-extrabold tracking-tighter mb-5">ARCHITECTURAL INTEGRITY & SPATIAL LOGIC.</h1>
                 </div>
                 <div class="block">
-                    <p class="border-l-3 pl-7 mr-12 text-lg/7 mb-8">A focused investigation into modular structures and technical precision within high-density urban environments. Designed for clarity, authority, and high-performance utility.</p>
+                    <p class="border-l-4 pl-7 mr-12 xl:text-lg/6 mb-8 w-85">A focused investigation into modular structures and technical precision within high-density urban environments. Designed for clarity, authority, and high-performance utility.</p>
                     <div class="grid grid-cols-2 gap-4 mr-2">
-                        <a href="#" class="bg-tertiary text-white text-sm/5 font-medium text-center py-4 px-8 hover:bg-primary"><p>EXPLORE PORTFOLIO</p></a>
-                        <a href="#" class="bg-grey text-tertiary text-sm/5 font-medium text-center py-4 px-8 hover:bg-primary hover:text-white"><p>OUR PHILOSOPHY</p></a>
+                        <a href="#" class="bg-tertiary text-white text-sm/5 xl:text-sm/5 font-medium text-center py-4 px-10 hover:bg-primary"><p>EXPLORE PORTFOLIO</p></a>
+                        <a href="#" class="bg-grey text-tertiary text-sm/5 xl:text-sm/5 font-medium text-center py-4 px-10 hover:bg-primary hover:text-white"><p>OUR PHILOSOPHY</p></a>
                     </div>
                 </div>
             </div>
@@ -87,24 +98,31 @@
 
     <!-- Statistics section -->
     <section class="bg-secondary border-t-2 border-grey">
-        <div class="grid grid-cols-2 px-8 py-11 gap-10 md:grid-cols-4 md:gap-20">
-            <div class="block border-r-2 border-grey py-2 md:px-0 md:py-0">
-                <p class="font-medium h-13 md:h-6">PROJECTS COMPLETED</p>
-                <h3 class="text-5xl italic font-bold">42+</h3>
+
+        <div class="grid grid-cols-[24%_20%_21%_10%] gap-30 px-8 py-14">
+
+            <div class="flex flex-col justify-center h-13 border-r-2 border-grey">
+                <p class="font-medium h-13 md:h-6 xl:text-lg tracking-wide mb-1">PROJECTS COMPLETED</p>
+                <h3 class="md:text-4xl italic font-extrabold">42+</h3>
             </div>
-            <div class="block border-r-2 border-grey py-2 sm:px-0 sm:py-0">
-                <p class="font-medium h-13 md:h-6">GLOBAL AWARDS</p>
-                <h3 class="text-5xl italic font-bold">12</h3>
+
+            <div class="flex flex-col justify-center h-13 border-r-2 border-grey">
+                <p class="font-medium h-13 md:h-6 xl:text-lg tracking-wide mb-1">GLOBAL AWARDS</p>
+                <h3 class="md:text-4xl italic font-extrabold">12</h3>
             </div>
-            <div class="block border-r-2 border-grey py-2 sm:px-0 sm:py-0">
-                <p class="font-medium h-13 md:h-6">TECHNICAL CERTS</p>
-                <h3 class="text-5xl italic font-bold">08</h3>
+
+            <div class="flex flex-col justify-center h-13 border-r-2 border-grey">
+                <p class="font-medium h-13 md:h-6 xl:text-lg tracking-wide mb-1">TECHNICAL CERTS</p>
+                <h3 class="md:text-4xl italic font-extrabold">08</h3>
             </div>
-            <div class="block border-r-2 border-grey py-2 sm:px-0 sm:py-0 sm:border-0">
-                <p class="font-medium h-13 md:h-6">DESIGN LABS</p>
-                <h3 class="text-5xl italic font-bold">03</h3>
+
+            <div class="flex flex-col justify-center h-13 ">
+                <p class="font-medium h-13 md:h-6 xl:text-lg tracking-wide mb-1">DESIGN LABS</p>
+                <h3 class="md:text-4xl italic font-extrabold">03</h3>
             </div>
+
         </div>
+
     </section>
 
     <section class="bg-secondary border-t-2 border-grey">
@@ -113,11 +131,11 @@
                 <div id="left-column" class="flex flex-col w-full pl-8 pr-5 py-10">
 
                     <div class="bg-[url('Files/Geometric%20Light%20on%20Concrete.png')] bg-cover bg-center bg-no-repeat h-full p-10 mt-auto content-end text-white">
-                        <p class="text-lg tracking-widest">PROJECT 001</p>
-                        <h1 class="font-extrabold xl:text-4xl/10 xs:text-4xl/15 sm:text-5xl/12 mb-4">THE MONOLITH PAVILION</h1>
+                        <p class="text-lg tracking-extrawide mb-1">PROJECT 001</p>
+                        <h1 class="font-extrabold tracking-wider xl:text-4xl/10 xs:text-4xl/15 sm:text-5xl/12 mb-4">THE MONOLITH PAVILION</h1>
                         <p class="w-110 text-md mb-8">Exploration of concrete as a fluid yet structural element in public transit hubs.</p>
                         <div class="flex gap-3">
-                            <P class="text-sm font-bold tracking-widest content-center mb-3">VIEW CASE STUDY</P>
+                            <P class="text-sm font-bold tracking-wider content-center mb-3">VIEW CASE STUDY</P>
                             <svg class="h-6 w-6 fill-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M566.6 342.6C579.1 330.1 579.1 309.8 566.6 297.3L406.6 137.3C394.1 124.8 373.8 124.8 361.3 137.3C348.8 149.8 348.8 170.1 361.3 182.6L466.7 288L96 288C78.3 288 64 302.3 64 320C64 337.7 78.3 352 96 352L466.7 352L361.3 457.4C348.8 469.9 348.8 490.2 361.3 502.7C373.8 515.2 394.1 515.2 406.6 502.7L566.6 342.7z"/></svg>
                         </div>
                     </div>
@@ -132,8 +150,8 @@
 
                             <div class="flex-col w-full h-full border-b-2 border-darkgrey pb-10 mb-5">
                                 <div class="w-120">
-                                    <p class="tracking-widest mb-5">METHODOLOGY</p>
-                                    <h3 class="text-3xl/9 tracking-tight font-extrabold mb-5">BIM INTEGRATION & STRUCTURAL ANALYTICS</h3>
+                                    <p class="text-lg tracking-extrawide mb-5">METHODOLOGY</p>
+                                    <h3 class="text-3xl/9 tracking-tightest font-extrabold mb-5">BIM INTEGRATION & STRUCTURAL ANALYTICS</h3>
                                     <p class="text-md mb-8">Every project follows a rigid grid system of 8px increments, ensuring mathematical perfection from initial concept to the final blueprint.</p>
                                 </div>
                             </div>
