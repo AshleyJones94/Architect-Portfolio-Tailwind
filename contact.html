@@ -15,6 +15,7 @@
             --color-tertiary: rgba(0, 0, 0, 1);
             --color-lightgrey: rgba(243, 243, 243, 1);
             --color-grey: rgba(226, 226, 226, 1);
+            --color-darkergrey: rgba(213, 213, 213, 1);
             --color-darkgrey: rgba(130, 130, 130, 1);
         }
         @theme {
@@ -25,6 +26,17 @@
             --breakpoint-lg: 1024px;
             --breakpoint-xl: 1280px;
             --breakpoint-2xl: 1536px;
+        }
+        @theme {
+            --tracking-tightest: -0.075em;
+            --tracking-tigher: -0.05em;
+            --tracking-tight: -0.025em;
+            --tracking-normal: 0em;
+            --tracking-wide: 0.025em;
+            --tracking-wider: 0.05em;
+            --tracking-widest: 0.1em;
+            --tracking-extrawide: 0.14em;
+            --tracking-ultrawide: 0.3em;
         }
     </style>
     <title>My Portfolio - Contact</title>
@@ -66,51 +78,52 @@
 
     <!-- Leave your mark section -->
     <section class="bg-secondary px-8">
-        <div class="pt-20 md:pt-27 pb-17 border-b-2 border-darkgrey">
-            <div class="block border-l-4 pl-5 md:pl-10 lg:w-190">
-                <p class="text-sm tracking-wider mb-2">03 // INQUIRY_NODE</p>
-                <h1 class="text-4xl/8 xs:text-5xl/10 sm:text-6xl/10 md:text-7xl/20 lg:text-8xl/20 font-extrabold mb-8">LEAVE YOUR <span class="italic underline">MARK.</span></h1>
+        <div class="pt-13 pb-18 border-b-2 border-darkgrey">
+            <div class="block border-l-4 pl-8 w-190">
+                <p class="text-sm tracking-extrawide mb-2">03 // INQUIRY_NODE</p>
+                <h1 class="text-4xl/8 xs:text-5xl/10 sm:text-6xl/10 md:text-7xl/20 lg:text-8xl/23 tracking-wider font-extrabold mb-9">LEAVE YOUR <span class="italic underline text-darkgrey">MARK.</span></h1>
                 <p class="tracking-wider">CURRENTLY EXPLORING THE INTERSECTION OF TECTONIC MATERIALITY AND DIGITAL INTERFACES. OPEN FOR ARCHITECTURAL VISUALIZATIONS, FULL-STACK COLLABORATIONS, AND TECHNICAL DIALOGUE.</p>
             </div>
         </div>
     </section>
 
     <!-- Contact form section -->
-    <section class="bg-secondary px-8 pb-10 pt-15">
-        <div class="grid grid-cols-1 lg:grid-cols-2 justify-center gap-5 xl:gap-40 mb-0 md:mb-0 border">
+    <section class="bg-secondary px-8 pt-17 pb-0">
 
-            <div class="border-2 border-grey bg-lightgrey px-10 py-13 xl:w-170 2xl:w-190 xl:mb-52 border">
+        <div class="grid grid-cols-2 gap-74 justify-center">
 
-                <div class="xl:flex justify-evenly mb-5 xl:mb-15 gap-14">
+            <div class="border-2 border-grey bg-lightgrey px-10 pt-13 pb-11 w-170 w-190 mb-52 border">
 
-                    <div class="block h-auto w-full mb-5 md:mb-0">
-                        <label for="name" class="block text-sm font-bold mb-5">FULL NAME</label>
-                        <input type="text" class="block text-darkgrey border-2 border-grey py-4 w-full" placeholder="ALEX_VANCE">
+                <div class="flex justify-evenly mb-16 gap-14">
+
+                    <div class="block h-auto w-full">
+                        <label for="name" class="block text-xs tracking-extrawide font-bold mb-5">FULL NAME</label>
+                        <input type="text" class="block text-darkgrey border-2 border-grey py-4 w-full placeholder-darkergrey" placeholder="ALEX_VANCE">
                     </div>
 
                     <div class="block h-auto w-full">
-                        <label for="email" class="block text-sm font-bold mb-5">EMAIL ADDRESS</label>
-                        <input type="text" class="block text-darkgrey border-2 border-grey py-4 w-full" placeholder="CLIENT@DOMAIN.COM">
+                        <label for="email" class="block text-xs tracking-extrawide font-bold mb-5">EMAIL ADDRESS</label>
+                        <input type="text" class="block text-darkgrey border-2 border-grey py-4 w-full placeholder-darkergrey" placeholder="CLIENT@DOMAIN.COM">
                     </div>
 
                 </div>
 
-                <div class="mb-5 md:mb-24">
-                    <div class="h-25">
-                        <label for="subject" class="block text-sm font-bold mb-5">SUBJECT</label>
-                        <input type="text" class="text-darkgrey border-2 border-grey w-full py-4" placeholder="PROJECT_COLLABORATION">
+                <div class="mb-11">
+                    <div class="h-27">
+                        <label for="subject" class="block text-xs tracking-extrawide font-bold mb-5">SUBJECT</label>
+                        <input type="text" class="text-darkgrey border-2 border-grey w-full placeholder-darkergrey py-4" placeholder="PROJECT_COLLABORATION">
                     </div>
                 </div>
 
-                <div class="mb-5 md:mb-24">
-                    <div class="h-40">
-                        <label for="message" class="inline-block text-sm font-bold mb-4">MESSAGE</label>
-                        <textarea class="inline-block text-darkgrey text-left border-2 border-grey w-full py-4 h-30" placeholder="DESCRIBE THE SCOPE..."></textarea>
+                <div class="mb-22">
+                    <div class="h-42">
+                        <label for="message" class="inline-block text-xs tracking-extrawide font-bold mb-4">MESSAGE</label>
+                        <textarea class="inline-block text-darkgrey text-left border-2 border-grey w-full placeholder-darkergrey py-4 h-32" placeholder="DESCRIBE THE SCOPE..."></textarea>
                     </div>
                 </div>
 
-                <a href="#" class="flex justify-between position-relative items-center bg-tertiary md:w-92 px-4 md:px-12 md:py-6 hover:bg-primary hover:text-primary">
-                    <p class="text-white tracking-widest">INITIALIZE CONTACT</p>
+                <a href="#" class="flex justify-between position-relative items-center bg-tertiary w-92 px-12 py-7 hover:bg-primary hover:text-primary">
+                    <p class="text-white text-sm font-bold tracking-ultrawide">INITIALIZE CONTACT</p>
                     <svg
                         class="h-5 w-5 fill-white"
                         xmlns="http://www.w3.org/2000/svg"
@@ -124,24 +137,24 @@
             </div>
 
             <div class="vertical-flex w-full">
-                <div class="md:w-70 mb-8">
-                    <div class="flex mb-5 items-center">
+                <div class="md:w-70 mb-7">
+                    <div class="flex mb-6 items-center">
                         <div class="border-3 w-14 h-1"></div>
                         <p class="text-sm font-bold tracking-wide ml-4">GEOGRAPHIC NODE</p>
                     </div>
-                    <h3 class="text-2xl font-extrabold mb-3">METRO_STATION_404</h3>
-                    <p>128 TECH PAVILION, LEVEL 02 ZURICH, SWITZERLAND CH-8001</p>
+                    <h3 class="text-3xl tracking-tighter font-extrabold mb-3">METRO_STATION_404</h3>
+                    <p class="text-md tracking-wider">128 TECH PAVILION, LEVEL 02 ZURICH, SWITZERLAND CH-8001</p>
                 </div>
                 <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d19036.180368815705!2d-0.14736556787246746!3d51.50515726192363!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2suk!4v1794675789336!5m2!1sen!2suk" 
-                        class="w-full h-75 border-2 border-grey allowfullscreen mb-16">
+                        class="w-full h-74 border-2 border-grey allowfullscreen mb-17">
                 </iframe>
-                <div class="w-full mb-17">
-                    <div class="flex mb-3 items-center">
+                <div class="w-full mb-18">
+                    <div class="flex mb-4 items-center">
                         <div class="border-3 w-14 h-1"></div>
-                        <p class="text-sm font-bold tracking-wide ml-4">DIRECT REACH</p>
+                        <p class="text-xs font-bold tracking-widest ml-4">DIRECT REACH</p>
                     </div>
 
-                    <a href="#" class="flex justify-between position-relative items-center border-b-2 border-grey pt-3 pb-4 mb-2 hover:text-primary"><h3 class="text-2xl font-extrabold">HELLO@STUDIOARCHIVE.IO</h3>
+                    <a href="#" class="flex justify-between position-relative items-center border-b-2 border-grey pt-3 pb-4 mb-2 hover:text-primary"><h3 class="text-2xl tracking-tighter font-extrabold">HELLO@STUDIOARCHIVE.IO</h3>
                         <svg
                             class="h-6 w-6 fill-black"
                             xmlns="http://www.w3.org/2000/svg"
@@ -151,7 +164,7 @@
                                 d="M354.4 83.8C359.4 71.8 371.1 64 384 64L544 64C561.7 64 576 78.3 576 96L576 256C576 268.9 568.2 280.6 556.2 285.6C544.2 290.6 530.5 287.8 521.3 278.7L464 221.3L310.6 374.6C298.1 387.1 277.8 387.1 265.3 374.6C252.8 362.1 252.8 341.8 265.3 329.3L418.7 176L361.4 118.6C352.2 109.4 349.5 95.7 354.5 83.7zM64 240C64 195.8 99.8 160 144 160L224 160C241.7 160 256 174.3 256 192C256 209.7 241.7 224 224 224L144 224C135.2 224 128 231.2 128 240L128 496C128 504.8 135.2 512 144 512L400 512C408.8 512 416 504.8 416 496L416 416C416 398.3 430.3 384 448 384C465.7 384 480 398.3 480 416L480 496C480 540.2 444.2 576 400 576L144 576C99.8 576 64 540.2 64 496L64 240z"/>
                         </svg></a>
 
-                    <a href="#" class="flex justify-between position-relative items-center border-b-2 border-grey pt-3 pb-4 mb-2 hover:text-primary"><h3 class="text-2xl font-extrabold">+41000 000 000</h3>
+                    <a href="#" class="flex justify-between position-relative items-center border-b-2 border-grey pt-3 pb-4 mb-2 hover:text-primary"><h3 class="text-2xl tracking-tighter font-extrabold">+41000 000 000</h3>
                         <svg
                             class="h-6 w-6 fill-black"
                             xmlns="http://www.w3.org/2000/svg"
@@ -162,12 +175,12 @@
                         </svg></a>
                 </div>
 
-                <div class="flex items-center mb-7">
+                <div class="flex items-center mb-6">
                     <div class="border-3 w-14 h-1"></div>
-                    <p class="text-sm font-bold tracking-wide ml-4">DIGITAL PRESENCE</p>
+                    <p class="text-xs font-bold tracking-widest ml-4">DIGITAL PRESENCE</p>
                 </div>
-                <div class="md:flex md:gap-4">
-                    <a href="#" class="flex justify-between position-relative items-center border-2 border-black pl-7 pr-6 py-4 mb-5 md:mb-0 hover:bg-primary hover:text-white"><p class="text-tertiary text-xs font-extrabold tracking-widest mr-2">INSTAGRAM</p>
+                <div class="flex gap-4">
+                    <a href="#" class="flex justify-between position-relative items-center border-2 border-black px-7 py-4 hover:bg-primary hover:text-white"><p class="text-tertiary text-xs font-extrabold tracking-wide mr-2">INSTAGRAM</p>
                     <svg
                         class="h-5 w-5 fill-black"
                         xmlns="http://www.w3.org/2000/svg"
@@ -176,7 +189,7 @@
                         <path 
                             d="M354.4 83.8C359.4 71.8 371.1 64 384 64L544 64C561.7 64 576 78.3 576 96L576 256C576 268.9 568.2 280.6 556.2 285.6C544.2 290.6 530.5 287.8 521.3 278.7L464 221.3L310.6 374.6C298.1 387.1 277.8 387.1 265.3 374.6C252.8 362.1 252.8 341.8 265.3 329.3L418.7 176L361.4 118.6C352.2 109.4 349.5 95.7 354.5 83.7zM64 240C64 195.8 99.8 160 144 160L224 160C241.7 160 256 174.3 256 192C256 209.7 241.7 224 224 224L144 224C135.2 224 128 231.2 128 240L128 496C128 504.8 135.2 512 144 512L400 512C408.8 512 416 504.8 416 496L416 416C416 398.3 430.3 384 448 384C465.7 384 480 398.3 480 416L480 496C480 540.2 444.2 576 400 576L144 576C99.8 576 64 540.2 64 496L64 240z"/>
                     </svg></a>
-                    <a href="#" class="flex justify-between position-relative items-center border-2 border-black pl-7 pr-6 py-4 mb-5 md:mb-0 hover:bg-primary hover:text-white"><p class="text-tertiary text-xs font-extrabold tracking-widest mr-2">LINKEDIN</p>
+                    <a href="#" class="flex justify-between position-relative items-center border-2 border-black px-6 py-4 hover:bg-primary hover:text-white"><p class="text-tertiary text-xs font-extrabold tracking-widest mr-2">LINKEDIN</p>
                     <svg
                         class="h-5 w-5 fill-black"
                         xmlns="http://www.w3.org/2000/svg"
@@ -185,7 +198,7 @@
                         <path 
                             d="M354.4 83.8C359.4 71.8 371.1 64 384 64L544 64C561.7 64 576 78.3 576 96L576 256C576 268.9 568.2 280.6 556.2 285.6C544.2 290.6 530.5 287.8 521.3 278.7L464 221.3L310.6 374.6C298.1 387.1 277.8 387.1 265.3 374.6C252.8 362.1 252.8 341.8 265.3 329.3L418.7 176L361.4 118.6C352.2 109.4 349.5 95.7 354.5 83.7zM64 240C64 195.8 99.8 160 144 160L224 160C241.7 160 256 174.3 256 192C256 209.7 241.7 224 224 224L144 224C135.2 224 128 231.2 128 240L128 496C128 504.8 135.2 512 144 512L400 512C408.8 512 416 504.8 416 496L416 416C416 398.3 430.3 384 448 384C465.7 384 480 398.3 480 416L480 496C480 540.2 444.2 576 400 576L144 576C99.8 576 64 540.2 64 496L64 240z"/>
                     </svg></a>
-                    <a href="#" class="flex justify-between position-relative items-center border-2 border-black pl-7 pr-6 py-4 mb-5 md:mb-0 hover:bg-primary hover:text-white"><p class="text-tertiary text-xs font-extrabold tracking-widest mr-2">GITHUB</p>
+                    <a href="#" class="flex justify-between position-relative items-center border-2 border-black px-6 py-4 hover:bg-primary hover:text-white"><p class="text-tertiary text-xs font-extrabold tracking-widest mr-2">GITHUB</p>
                     <svg
                         class="h-5 w-5 fill-black"
                         xmlns="http://www.w3.org/2000/svg"
