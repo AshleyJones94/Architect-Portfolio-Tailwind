@@ -1,3 +1,5 @@
+Website is live at temporary domain: https://epic-solomon.217-194-210-16.plesk.page
+
 <img width="1440" height="900" alt="Screenshot 2026-11-22 at 20 47 14" src="https://github.com/user-attachments/assets/04f60b44-0fb6-4851-9b49-1f4ef8944eab" />
 
 I added custom colours, breakpoints, and character spacing by adding @theme blocks to the style tags of the head section of my HTML files. I firstly added the cdn script, and then @theme blocks with individual values i.e., --color-primary: rgba(38, 121, 255, 1);. I included custom breakpoints, most of which are the same as the default breakpoints but I included a 2xs breakpoint for smaller devices, and I also included custom character spacing/tracking values so I could copy the assignment to the exact detail.
